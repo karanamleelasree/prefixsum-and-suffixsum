@@ -13,5 +13,5 @@ public class LeftSumAndRightSum {
         System.out.println("Index " + i + ": Left = " + leftSum + ", Right = " + rightSum);
         leftSum += arr[i];
     }
-}s
+}
 }
